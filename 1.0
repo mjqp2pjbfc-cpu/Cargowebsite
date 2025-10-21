@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cargo Automotive Repair, LLC</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #F2F2F2;
+      color: #2C2C2C;
+    }
+    header {
+      background-color: #3A7D44;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #2C2C2C;
+      display: flex;
+      justify-content: center;
+      padding: 10px;
+    }
+    nav a {
+      color: #F2F2F2;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #C8102E;
+    }
+    .hero {
+      background-color: #3A7D44;
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .hero button {
+      background-color: #C8102E;
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      font-size: 1em;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      color: #3A7D44;
+    }
+    .values, .objectives {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .values div, .objectives div {
+      flex: 1;
+      background-color: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    footer {
+      background-color: #2C2C2C;
+      color: #F2F2F2;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Cargo Automotive Repair, LLC</h1>
+  <p>Making your car go and protecting your precious cargo</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#values">Values</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+  <h2>Honest, Safe, Community-Focused Auto Repair</h2>
+  <p>Where drivers and their tow crews come together to make the road safer for everyone.</p>
+  <button>Book an Appointment</button>
+</div>
+
+<section id="about">
+  <h2>Our Mission</h2>
+  <p>Cargo Automotive Repair was founded with safety, honesty, and community in mind. Our mission is to build a symbiotic relationship between drivers and technicians that promotes safe travel for everyone.</p>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <ul>
+    <li>Honest and safe vehicle repair</li>
+    <li>Preventive maintenance prioritization</li>
+    <li>Catastrophic failure detection</li>
+    <li>Insurance collaboration for maintenance discounts</li>
+  </ul>
+</section>
+
+<section id="values">
+  <h2>Core Values</h2>
+  <div class="values">
+    <div><strong>🔒 Safety</strong><br>We prioritize your well-being on the road.</div>
+    <div><strong>🤝 Honesty</strong><br>Transparent diagnostics and fair service.</div>
+    <div><strong>🏘️ Community</strong><br>We serve and uplift our local drivers.</div>
+  </div>
+</section>
+
+<section>
+  <h2>Core Objectives</h2>
+  <div class="objectives">
+    <div>✅ Provide honest and safe vehicle repair</div>
+    <div>🔍 Identify potential failures and prioritize repairs</div>
+    <div>📉 Reduce repeat visits through proactive care</div>
+    <div>💸 Partner with insurers to reward maintenance-minded customers</div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p><strong>Location:</strong> Cheney, WA<br>
+     <strong>Phone:</strong> [Insert number]<br>
+     <strong>Email:</strong> [Insert email]<br>
+     <strong>Hours:</strong> [Insert shop hours]</p>
+</section>
+
+<footer>
+  <p>&copy; 2025 Cargo Automotive Repair, LLC. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
